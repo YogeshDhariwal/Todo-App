@@ -1,0 +1,11 @@
+
+:root{
+  background-color:rgb(151, 247, 247);
+}
+
+@media (max-width:768){
+  .des{
+    width: 10vh;
+   height: 10vh;
+  }
+}
